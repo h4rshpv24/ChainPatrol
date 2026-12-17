@@ -1,0 +1,13 @@
+test_incomplete_block (test_integrated_lab.LabTests.test_incomplete_block) ... ok
+test_modified_payload (test_integrated_lab.LabTests.test_modified_payload) ... ok
+test_normal (test_integrated_lab.LabTests.test_normal) ... ok
+test_timing_bands (test_integrated_lab.LabTests.test_timing_bands) ... ok
+test_timing_uncertain (test_integrated_lab.LabTests.test_timing_uncertain) ... ok
+test_valid (test_integrated_lab.LabTests.test_valid) ... ok
+test_wrong_flow (test_integrated_lab.LabTests.test_wrong_flow) ... ok
+test_wrong_sequence (test_integrated_lab.LabTests.test_wrong_sequence) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

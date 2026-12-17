@@ -1,0 +1,6 @@
+Block 1: RECOVERED
+Modified Block 2: ATTACKED
+Expected block: 2
+Original Block 2: RECOVERED
+Repeated Block 2: UNEXPECTED BLOCK
+Expected block: 3

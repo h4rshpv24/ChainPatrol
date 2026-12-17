@@ -1,0 +1,14 @@
+Target IPD: 100 ms
+Average IPD: 115.14 ms
+Minimum IPD: 100.84 ms
+Maximum IPD: 159.52 ms
+Standard deviation: 17.39 ms
+Packet 2: deviation = 3.51 ms
+Packet 3: deviation = 1.39 ms
+Packet 4: deviation = 24.18 ms
+Packet 5: deviation = 0.84 ms
+Packet 6: deviation = 8.69 ms
+Packet 7: deviation = 9.70 ms
+Packet 8: deviation = 59.52 ms
+Packet 9: deviation = 8.35 ms
+Packet 10: deviation = 20.07 ms

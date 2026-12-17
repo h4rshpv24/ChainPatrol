@@ -1,0 +1,6 @@
+Valid block: RECOVERED | All checks passed
+Modified data: ATTACKED | Integrity mismatch
+Wrong flow: ATTACKED | Incorrect FlowID
+Wrong sequence: ATTACKED | Unexpected BlockNum
+Missing trailer: UNDECODABLE | Incomplete trailer
+Valid next block: RECOVERED | All checks passed

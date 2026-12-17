@@ -1,0 +1,6 @@
+BlockNum: 3
+FlowID: 5
+HMAC: 8fa9
+Trailer size: 4 bytes
+Original data: True
+Modified data: False

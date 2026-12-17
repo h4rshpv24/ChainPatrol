@@ -1,0 +1,10 @@
+=== BASELINE PERFORMANCE ===
+Packets received: 100
+IPD measurements: 99
+Delivery rate: 100.00%
+Mean IPD: 102.00 ms
+Median IPD: 101.64 ms
+Minimum IPD: 98.22 ms
+Maximum IPD: 105.40 ms
+Standard deviation: 1.25 ms
+Mean absolute timing error: 2.06 ms

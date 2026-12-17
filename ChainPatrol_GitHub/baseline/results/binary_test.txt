@@ -1,0 +1,5 @@
+Original: 0105776e
+Binary: 00000001000001010111011101101110
+Bit count: 32
+Recovered: 0105776e
+Match: True

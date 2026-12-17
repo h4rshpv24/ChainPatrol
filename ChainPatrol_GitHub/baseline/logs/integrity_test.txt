@@ -1,0 +1,4 @@
+Original message: b'Hello ChainPatrol'
+HMAC: 479f8a504d1e3ddb8fbf0a778c69361f2951271a3d5295e14e0673c85b939453
+Original verification: True
+Modified verification: False

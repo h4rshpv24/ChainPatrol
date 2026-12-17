@@ -1,0 +1,6 @@
+=== SIMULATED RECOVERY EVALUATION ===
+Perfect recovery: RECOVERED | All checks passed
+Corrupted integrity field: ATTACKED | Integrity mismatch
+Incomplete recovery: UNDECODABLE | Incomplete trailer
+Failed recovery: UNDECODABLE | Incomplete trailer
+Modified payload: ATTACKED | Integrity mismatch

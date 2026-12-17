@@ -1,0 +1,6 @@
+=== TIMING TOLERANCE ANALYSIS ===
+Tolerance: +/-1 ms | Within range: 17/99 | 17.17%
+Tolerance: +/-2 ms | Within range: 58/99 | 58.59%
+Tolerance: +/-3 ms | Within range: 76/99 | 76.77%
+Tolerance: +/-5 ms | Within range: 97/99 | 97.98%
+Tolerance: +/-10 ms | Within range: 99/99 | 100.00%

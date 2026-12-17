@@ -1,0 +1,3 @@
+Perfect recovery: BER = 0.000%
+Single bit error: BER = 3.125%
+Incomplete recovery: UNDECODABLE

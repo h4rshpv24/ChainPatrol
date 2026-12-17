@@ -1,0 +1,116 @@
+[
+  {
+    "scenario": "normal",
+    "states": [
+      "NORMAL"
+    ],
+    "expected": [
+      "NORMAL"
+    ],
+    "packets_sent": 33,
+    "packets_received": 33,
+    "send_payload_bytes": 330,
+    "recv_payload_bytes": 330,
+    "encoded_intervals": 0,
+    "decoded_intervals": 0,
+    "incorrect_decoded_bits": 0,
+    "undecodable_intervals": 0,
+    "mean_abs_target_error_ms": null,
+    "mean_within_block_ipd_ms": 118.8172836875,
+    "max_abs_target_error_ms": null,
+    "decoded_bit_error_rate_pct": null,
+    "payload_identical": true
+  },
+  {
+    "scenario": "watermark",
+    "states": [
+      "UNDECODABLE",
+      "UNDECODABLE"
+    ],
+    "expected": [
+      "RECOVERED",
+      "RECOVERED"
+    ],
+    "packets_sent": 66,
+    "packets_received": 66,
+    "send_payload_bytes": 660,
+    "recv_payload_bytes": 660,
+    "encoded_intervals": 64,
+    "decoded_intervals": 36,
+    "incorrect_decoded_bits": 7,
+    "undecodable_intervals": 28,
+    "mean_abs_target_error_ms": 27.980451671875002,
+    "mean_within_block_ipd_ms": 120.346554484375,
+    "max_abs_target_error_ms": 215.194568,
+    "decoded_bit_error_rate_pct": 19.444444444444443,
+    "payload_identical": true
+  },
+  {
+    "scenario": "watermark_repeat",
+    "states": [
+      "UNDECODABLE",
+      "ATTACKED"
+    ],
+    "expected": [
+      "RECOVERED",
+      "RECOVERED"
+    ],
+    "packets_sent": 66,
+    "packets_received": 66,
+    "send_payload_bytes": 660,
+    "recv_payload_bytes": 660,
+    "encoded_intervals": 64,
+    "decoded_intervals": 53,
+    "incorrect_decoded_bits": 3,
+    "undecodable_intervals": 11,
+    "mean_abs_target_error_ms": 18.78145278125,
+    "mean_within_block_ipd_ms": 111.2021900625,
+    "max_abs_target_error_ms": 303.899894,
+    "decoded_bit_error_rate_pct": 5.660377358490566,
+    "payload_identical": true
+  },
+  {
+    "scenario": "modified_payload",
+    "states": [
+      "UNDECODABLE"
+    ],
+    "expected": [
+      "ATTACKED"
+    ],
+    "packets_sent": 33,
+    "packets_received": 33,
+    "send_payload_bytes": 330,
+    "recv_payload_bytes": 330,
+    "encoded_intervals": 32,
+    "decoded_intervals": 18,
+    "incorrect_decoded_bits": 2,
+    "undecodable_intervals": 14,
+    "mean_abs_target_error_ms": 50.0580074375,
+    "mean_within_block_ipd_ms": 142.427979,
+    "max_abs_target_error_ms": 276.835018,
+    "decoded_bit_error_rate_pct": 11.11111111111111,
+    "payload_identical": false
+  },
+  {
+    "scenario": "timing_disturbance",
+    "states": [
+      "UNDECODABLE"
+    ],
+    "expected": [
+      "UNDECODABLE"
+    ],
+    "packets_sent": 33,
+    "packets_received": 33,
+    "send_payload_bytes": 330,
+    "recv_payload_bytes": 330,
+    "encoded_intervals": 32,
+    "decoded_intervals": 22,
+    "incorrect_decoded_bits": 2,
+    "undecodable_intervals": 10,
+    "mean_abs_target_error_ms": 14.534033812499999,
+    "mean_within_block_ipd_ms": 107.0257843125,
+    "max_abs_target_error_ms": 66.63992099999999,
+    "decoded_bit_error_rate_pct": 9.090909090909092,
+    "payload_identical": true
+  }
+]
