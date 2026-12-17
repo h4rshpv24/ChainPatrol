@@ -17,5 +17,5 @@ Keep the resulting logs even if a test fails.
 
 The reference results were generated on a separate Debian Linux environment,
 not on the candidate's Kali VM. The new Kali run will produce independent
-evidence. All sources use Python's standard library. The code is AI-assisted
-and should be reviewed by the candidate before assessment submission.
+evidence. All sources use Python's standard library. AI tools were used to 
+assist with code development, documentation and experimental analysis.
