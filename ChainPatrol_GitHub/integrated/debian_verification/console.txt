@@ -1,0 +1,9 @@
+Observed integrated process output (AI-assisted independent verification, 2026-12-16):
+
+normal: NORMAL
+watermark: RECOVERED, RECOVERED
+watermark_repeat: RECOVERED, RECOVERED
+modified_payload: ATTACKED
+timing_disturbance: UNDECODABLE
+LAB RESULTS: PASS
+Integrated exit status: 0

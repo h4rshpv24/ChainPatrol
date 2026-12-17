@@ -1,0 +1,14 @@
+[
+  {
+    "state": "UNDECODABLE",
+    "reason": "Incomplete trailer",
+    "decoded_trailer": null,
+    "block_num": null,
+    "flow_id": null,
+    "tag_hex": null,
+    "block_index": 1,
+    "packets": 33,
+    "expected_block_after": 1,
+    "undecodable_intervals": 2
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "verification_date": "2026-12-16",
+  "conducted_by": "AI assistant in a separate Debian execution environment; not the student\u2019s Kali VM",
+  "verified_source_commit": "2c7019dc1b00bb005d1dfbee4618cc1be4bc5042",
+  "files_sha256": {
+    "src/analyze_integrated.py": "c1437916c87d2ec1c174ed1a11e61f1be8dacf50492248e7173f54f50a336b54",
+    "src/binary_utils.py": "c69d2aba65b1eb64278a5020a5dc3f70dfb5b89b58300a96b8d8297c151242df",
+    "src/block_tracker.py": "de2ebea7debceaed459d46e6213494ee1195f6cad2f142c05c4d4a75d1534864",
+    "src/integrated_lab.py": "b20661346fec7ca8c19569bc66dcd13bbb14abb7bee74fd17427e335ea868743",
+    "src/trailer.py": "2996bff4a893f0d1bb809296a9165691daa87bf3d7d3e41a6780c44673e9fdb9",
+    "src/verification.py": "7b04de747fb4966275bfdfa379a30d7c35644694b899b67d5b3b9d3342a7a0c4",
+    "tests/test_integrated_lab.py": "4764a4e3fd53dd06f68d11130cdcab6b958a5f1a019a6cab52d662c3be1e4a72"
+  }
+}

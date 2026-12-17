@@ -1,0 +1,143 @@
+[
+  {
+    "scenario": "normal",
+    "mode": "normal",
+    "fault": "honest",
+    "blocks": [
+      {
+        "state": "NORMAL",
+        "reason": "Timing measured; no trailer expected",
+        "decoded_trailer": null,
+        "block_num": null,
+        "flow_id": null,
+        "tag_hex": null,
+        "block_index": 1,
+        "packets": 33,
+        "expected_block_after": 1,
+        "undecodable_intervals": null
+      }
+    ],
+    "expected": [
+      "NORMAL"
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "watermark",
+    "mode": "watermark",
+    "fault": "honest",
+    "blocks": [
+      {
+        "state": "RECOVERED",
+        "reason": "All checks passed",
+        "decoded_trailer": "0105b434",
+        "block_num": 1,
+        "flow_id": 5,
+        "tag_hex": "b434",
+        "block_index": 1,
+        "packets": 33,
+        "expected_block_after": 2,
+        "undecodable_intervals": 0
+      },
+      {
+        "state": "RECOVERED",
+        "reason": "All checks passed",
+        "decoded_trailer": "020547c1",
+        "block_num": 2,
+        "flow_id": 5,
+        "tag_hex": "47c1",
+        "block_index": 2,
+        "packets": 33,
+        "expected_block_after": 3,
+        "undecodable_intervals": 0
+      }
+    ],
+    "expected": [
+      "RECOVERED",
+      "RECOVERED"
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "watermark_repeat",
+    "mode": "watermark",
+    "fault": "honest",
+    "blocks": [
+      {
+        "state": "RECOVERED",
+        "reason": "All checks passed",
+        "decoded_trailer": "0105b434",
+        "block_num": 1,
+        "flow_id": 5,
+        "tag_hex": "b434",
+        "block_index": 1,
+        "packets": 33,
+        "expected_block_after": 2,
+        "undecodable_intervals": 0
+      },
+      {
+        "state": "RECOVERED",
+        "reason": "All checks passed",
+        "decoded_trailer": "020547c1",
+        "block_num": 2,
+        "flow_id": 5,
+        "tag_hex": "47c1",
+        "block_index": 2,
+        "packets": 33,
+        "expected_block_after": 3,
+        "undecodable_intervals": 0
+      }
+    ],
+    "expected": [
+      "RECOVERED",
+      "RECOVERED"
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "modified_payload",
+    "mode": "watermark",
+    "fault": "modified_payload",
+    "blocks": [
+      {
+        "state": "ATTACKED",
+        "reason": "Integrity mismatch",
+        "decoded_trailer": "0105b434",
+        "block_num": 1,
+        "flow_id": 5,
+        "tag_hex": "b434",
+        "block_index": 1,
+        "packets": 33,
+        "expected_block_after": 1,
+        "undecodable_intervals": 0
+      }
+    ],
+    "expected": [
+      "ATTACKED"
+    ],
+    "passed": true
+  },
+  {
+    "scenario": "timing_disturbance",
+    "mode": "watermark",
+    "fault": "timing_disturbance",
+    "blocks": [
+      {
+        "state": "UNDECODABLE",
+        "reason": "Incomplete trailer",
+        "decoded_trailer": null,
+        "block_num": null,
+        "flow_id": null,
+        "tag_hex": null,
+        "block_index": 1,
+        "packets": 33,
+        "expected_block_after": 1,
+        "undecodable_intervals": 2
+      }
+    ],
+    "expected": [
+      "UNDECODABLE"
+    ],
+    "passed": true
+  }
+]

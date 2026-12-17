@@ -1,0 +1,26 @@
+[
+  {
+    "state": "RECOVERED",
+    "reason": "All checks passed",
+    "decoded_trailer": "0105b434",
+    "block_num": 1,
+    "flow_id": 5,
+    "tag_hex": "b434",
+    "block_index": 1,
+    "packets": 33,
+    "expected_block_after": 2,
+    "undecodable_intervals": 0
+  },
+  {
+    "state": "RECOVERED",
+    "reason": "All checks passed",
+    "decoded_trailer": "020547c1",
+    "block_num": 2,
+    "flow_id": 5,
+    "tag_hex": "47c1",
+    "block_index": 2,
+    "packets": 33,
+    "expected_block_after": 3,
+    "undecodable_intervals": 0
+  }
+]

@@ -24,6 +24,6 @@ For the integrated prototype, follow the [integrated README](integrated/README.m
 
 ## Experimental results
 
-My Kali Linux experiment received 231 of 231 packets. Eight unit tests passed, but only two of five integrated scenarios matched expectations. None of the four honest watermark blocks was recovered successfully. Timing variability limited reliable recovery. This is a research prototype, not a production-ready security system.
+My Kali Linux experiment received 231 of 231 packets, and eight unit tests passed. Two of five integrated scenarios matched expectations, but none of the four honest watermark blocks was recovered. A separate [AI-assisted Debian verification](integrated/debian_verification/) of my unchanged source subsequently matched all five scenarios, received all 231 packets and recovered all four honest blocks. That independent trial was not run by me on my Kali VM. The contrast demonstrates successful recovery under the observed Debian conditions while exposing timing limitations in Kali. This is a research prototype, not a production-ready security system.
 
 I used AI assistance for implementation, documentation and experimental analysis.

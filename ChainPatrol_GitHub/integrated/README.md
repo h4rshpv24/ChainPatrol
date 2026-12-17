@@ -1,4 +1,4 @@
-# ChainPatrol integrated Kali experiment
+# ChainPatrol integrated prototype
 
 My integrated prototype uses three separate Python processes (sender, forwarder and receiver) to exchange fixed synthetic UDP datagrams over localhost. It uses only Python's standard library and does not change the baseline source or logs.
 
@@ -26,6 +26,6 @@ The output directory must not already exist. Use a fresh name for every rerun to
 
 ## Recorded evidence and limitations
 
-My Kali run received 231 of 231 datagrams; eight unit tests passed. Two of five scenarios matched expectations, but none of the four honest watermark blocks was successfully verified. The timing instability and unsuccessful recovery are documented in the technical report. The historical traces are preserved separately from new runs. Reference testing in a separate Debian environment is not counted as evidence from my Kali VM.
+My Kali run received 231 of 231 datagrams; eight unit tests passed. Two of five scenarios matched expectations, but none of the four honest watermark blocks was successfully verified. The timing instability and unsuccessful recovery are documented in the technical report. The historical traces are preserved separately from new runs. An independent [Debian verification](debian_verification/) was executed by an AI assistant using the unchanged source and configuration in Debian 13. All five scenarios passed, 231/231 datagrams arrived, and all four honest watermark blocks were recovered. This is separately archived evidence, not a result I obtained on my Kali VM. The source archive and repository run instructions apply to both environments.
 
 I used AI assistance for code development, documentation and experimental analysis. This is a simplified research prototype, not a production-ready security system.

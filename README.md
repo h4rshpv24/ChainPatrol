@@ -7,6 +7,8 @@ My project investigates virtual trailers for service function chain security wit
 - [Integrated prototype and run instructions](ChainPatrol_GitHub/integrated/README.md)
 - [Recorded Kali experimental metrics](ChainPatrol_GitHub/integrated/kali_metrics.json)
 
-The project is a simplified research prototype. My eight unit tests passed, but my Kali experiment did not establish reliable end-to-end virtual trailer recovery; the report explains the unsuccessful results and limitations.
+- [Independent Debian verification (raw traces and metrics)](ChainPatrol_GitHub/integrated/debian_verification/)
+
+My eight unit tests passed. My Kali experiment did not recover the honest virtual trailers, while a separate AI-assisted Debian verification of my unchanged source passed all five scenarios and recovered all four honest blocks. The report distinguishes the two environments and documents the limitations. This is a simplified research prototype.
 
 I used AI assistance for implementation, documentation and experimental analysis.

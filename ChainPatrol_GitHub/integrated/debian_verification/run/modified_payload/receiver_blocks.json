@@ -1,0 +1,14 @@
+[
+  {
+    "state": "ATTACKED",
+    "reason": "Integrity mismatch",
+    "decoded_trailer": "0105b434",
+    "block_num": 1,
+    "flow_id": 5,
+    "tag_hex": "b434",
+    "block_index": 1,
+    "packets": 33,
+    "expected_block_after": 1,
+    "undecodable_intervals": 0
+  }
+]

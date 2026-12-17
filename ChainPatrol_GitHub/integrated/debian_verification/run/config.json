@@ -1,0 +1,15 @@
+{
+  "baseline_ms": 100.0,
+  "amplitude_ms": 20.0,
+  "tolerance_ms": 12.0,
+  "flow_id": 5,
+  "packets_per_block": 33,
+  "environment": {
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "os_release": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.7\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+    "logical_cpus": 9,
+    "mem_total": "MemTotal:       10206448 kB",
+    "network": "localhost UDP, ephemeral ports, separate sender/forwarder/receiver processes"
+  }
+}
