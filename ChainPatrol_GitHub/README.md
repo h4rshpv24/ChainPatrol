@@ -1,4 +1,4 @@
-# ChainPatrol — Virtual Trailer Proof of Concept
+# ChainPatrol - Virtual Trailer Proof of Concept
 
 My experimental proof of concept investigates virtual trailers for service function chain security.
 
