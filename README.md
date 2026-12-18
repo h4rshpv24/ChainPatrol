@@ -1,4 +1,4 @@
-# ChainPatrol — Virtual Trailer Proof of Concept
+# ChainPatrol - Virtual Trailer Proof of Concept
 
 My project investigates virtual trailers for service function chain security with a three-process localhost UDP testbed.
 
